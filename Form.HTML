@@ -53,31 +53,5 @@
                 <button>Submit</button>
             </div>
         </form>
-        <script>
-            const name = document.querySelector('#text');
-            const textError = document.querySelector('.text-error');
-
-            name.addEventListener('input', function(){
-                let nameRegex = /^[a-z][a-zA-Z]{2,}$/;
-                if(nameRegex.test(name.value)){
-                    textError.textContent="";
-                }else{
-                    textError.textContent="Invalid First Name";
-                }
-            });
-            const email = document.querySelector('#email');
-            const emailError = document.querySelector('.email-error');
-
-            email.addEventListener('input', function () {
-                let emailRegex = /^[a-zA-Z0-9]+([._+-][a-zA-Z0-9]+)*@[a-zA-Z0-9]+(\.[a-zA-Z]{2,}){1,2}$/;
-                if (emailRegex.test(email.value)) {
-                    emailError.textContent = "";
-                } else {
-                    emailError.textContent = "❌ Invalid Email Format";
-                }
-            });
-            
-
-        </script>
-    </body>
+        </body>
 </html>
