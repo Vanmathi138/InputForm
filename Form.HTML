@@ -53,5 +53,19 @@
                 <button>Submit</button>
             </div>
         </form>
-        </body>
+        <script>
+            const name = document.querySelector('#text');
+            const textError = document.querySelector('.text-error');
+
+            name.addEventListener('input', function(){
+                let nameRegex = /^[a-z][a-zA-Z]{2,}$/;
+                if(nameRegex.test(name.value)){
+                    textError.textContent="";
+                }else{
+                    textError.textContent="Invalid First Name";
+                }
+            });
+
+        </script>
+    </body>
 </html>
